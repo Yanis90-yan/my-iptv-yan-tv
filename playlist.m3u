@@ -338,6 +338,30 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/32243/index.m3u8
 #EXTINF:0 tvg-rec="7",VF Сериалы Турции
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/9123/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Скорая помощь
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/134/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пёс
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/165/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Пять минут тишины
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/166/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Первый отдел
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/167/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Шеф
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/168/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Невский
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/169/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Балабол
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/170/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Следствие вели...
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/172/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/31553/index.m3u8
@@ -395,7 +419,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/17051/index.m3u8
 #EXTINF:0 tvg-rec="0",NOW Series HD
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/15102/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD LT
+#EXTINF:0 tvg-rec="0",Duo Crime HD LT
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/20026/index.m3u8
 #EXTINF:0 tvg-rec="0",Turkish Dramas 3 HD IL
@@ -2177,6 +2201,12 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/2336/index.m3u8
 #EXTINF:0 tvg-rec="7",Моя Стихия
 #EXTGRP:познавательные
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/9221/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Своя игра
+#EXTGRP:познавательные
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/171/index.m3u8
+#EXTINF:0 tvg-rec="0",НТВ. Ты супер!
+#EXTGRP:познавательные
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/173/index.m3u8
 #EXTINF:0 tvg-rec="3",Еда
 #EXTGRP:познавательные
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/6009/index.m3u8
@@ -3533,7 +3563,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/7241/index.m3u8
 #EXTINF:0 tvg-rec="0",Arena Sport 1 FHD HR
 #EXTGRP:спорт
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/7263/index.m3u8
-#EXTINF:0 tvg-rec="0",Arena Sport 2 FHD HR
+#EXTINF:0 tvg-rec="0",Arena Sport 2 HD RS
 #EXTGRP:спорт
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/7264/index.m3u8
 #EXTINF:0 tvg-rec="0",Arena Sport 3 FHD HR
@@ -5180,7 +5210,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/12103/index.m3u8
 #EXTINF:0 tvg-rec="0",V Sport Motor SE
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/12104/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD EE
+#EXTINF:0 tvg-rec="0",Duo Crime HD EE
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/14129/index.m3u8
 #EXTINF:0 tvg-rec="0",ETV2 HD EE
@@ -5702,10 +5732,10 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/18013/index.m3u8
 #EXTINF:0 tvg-rec="0",8TV HD LV
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/18014/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 3 HD LV
+#EXTINF:0 tvg-rec="0",Duo Crime HD LV
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/18017/index.m3u8
-#EXTINF:0 tvg-rec="0",Duo 6 HD LV
+#EXTINF:0 tvg-rec="0",Duo Comedy HD LV
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/18018/index.m3u8
 #EXTINF:0 tvg-rec="0",KidZone Max HD LV
@@ -5804,7 +5834,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/19089/index.m3u8
 #EXTINF:0 tvg-rec="0",Italiana HD IT
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/19090/index.m3u8
-#EXTINF:0 tvg-rec="0",Offener Kanal Wernigerode DE
+#EXTINF:0 tvg-rec="0",Rai 4K IT
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/19091/index.m3u8
 #EXTINF:0 tvg-rec="0",Rai Gulp HD IT
@@ -5852,7 +5882,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/19230/index.m3u8
 #EXTINF:0 tvg-rec="0",Евразия HD (Орск)
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/19236/index.m3u8
-#EXTINF:0 tvg-rec="0",ЖИВИ! HD
+#EXTINF:0 tvg-rec="0",ЖИВИ!
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/19252/index.m3u8
 #EXTINF:0 tvg-rec="0",Югра
@@ -5939,7 +5969,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/20039/index.m3u8
 #EXTINF:0 tvg-rec="0",Cartoonito DE
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/20042/index.m3u8
-#EXTINF:0 tvg-rec="0",Nick Jr. HD DE
+#EXTINF:0 tvg-rec="0",NickToons HD DE
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/20043/index.m3u8
 #EXTINF:0 tvg-rec="0",Sky Cinema Premiere DE
@@ -6068,9 +6098,6 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/31313/index.m3u8
 #EXTINF:0 tvg-rec="0",Eurosport 1 HD DE
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/31314/index.m3u8
-#EXTINF:0 tvg-rec="0",Eurosport 2 HD DE
-#EXTGRP:другие
-http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/31315/index.m3u8
 #EXTINF:0 tvg-rec="0",Fashion TV HD DE
 #EXTGRP:другие
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/31316/index.m3u8
@@ -7046,7 +7073,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/10021/index.m3u8
 #EXTINF:0 tvg-rec="0",ТНТ HD 50
 #EXTGRP:HD
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/10024/index.m3u8
-#EXTINF:0 tvg-rec="0",FoodTime HD 50
+#EXTINF:0 tvg-rec="0",Fon TV HD
 #EXTGRP:HD
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/10025/index.m3u8
 #EXTINF:0 tvg-rec="0",Матч! Футбол 2 HD 50
@@ -7631,9 +7658,6 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/10049/index.m3u8
 #EXTINF:0 tvg-rec="3",Brazzers TV Europe Россия
 #EXTGRP:взрослые
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/910/index.m3u8
-#EXTINF:0 tvg-rec="0",Соблазн
-#EXTGRP:взрослые
-http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/1064/index.m3u8
 #EXTINF:0 tvg-rec="3",RedLight HD
 #EXTGRP:взрослые
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/242/index.m3u8
@@ -9905,7 +9929,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/6946/index.m3u8
 #EXTINF:0 tvg-rec="3",National 24 Plus RO
 #EXTGRP:moldovenească
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/6947/index.m3u8
-#EXTINF:0 tvg-rec="3",FilmBox+ Comedy RO
+#EXTINF:0 tvg-rec="3",FilmBox+ One RO
 #EXTGRP:moldovenească
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/6948/index.m3u8
 #EXTINF:0 tvg-rec="3",AMC RO
@@ -10139,7 +10163,7 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/7040/index.m3u8
 #EXTINF:0 tvg-rec="3",Nick Jr. RO
 #EXTGRP:moldovenească
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/7042/index.m3u8
-#EXTINF:0 tvg-rec="3",FilmBox+ Emotion FHD RO
+#EXTINF:0 tvg-rec="3",FilmBox+ Hits RO
 #EXTGRP:moldovenească
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/7043/index.m3u8
 #EXTINF:0 tvg-rec="3",FilmBox+ Comedy HD RO
@@ -11414,9 +11438,6 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/9010/index.m3u8
 #EXTINF:0 tvg-rec="7",Russian Extreme HD orig
 #EXTGRP:HD Orig
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/9042/index.m3u8
-#EXTINF:0 tvg-rec="7",Легенда
-#EXTGRP:HD Orig
-http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/9055/index.m3u8
 #EXTINF:0 tvg-rec="7",Старт HD orig
 #EXTGRP:HD Orig
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/9083/index.m3u8
@@ -12809,7 +12830,7 @@ http://cdn.balelbrus.com/bigteisti10/SOVKINO/index.m3u8?token=WWFuODg4fHxXVGt3Tk
 #EXTINF:0  tvg-id="elb186"  catchup="flussonic" catchup-days="3" tvg-name="День Победы HD" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/denpobedy.png",День Победы HD
 #EXTGRP:Фильмы и сериалы
 http://cdn.balelbrus.com/bigteisti10/DENPOBEDY/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb143"  catchup="flussonic" catchup-days="3" tvg-name="Комедийное HD" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/komedijnoe-hd.png",Комедийное HD
+#EXTINF:0  tvg-id="elb1781"  catchup="flussonic" catchup-days="3" tvg-name="Комедийное HD" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/komedijnoe-hd.png",Комедийное HD
 #EXTGRP:Фильмы и сериалы
 http://cdn.balelbrus.com/bigteisti8/komediinoe/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb168"  catchup="flussonic" catchup-days="3" tvg-name="Арсенал HD" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/arsenaltv.png",Арсенал HD
