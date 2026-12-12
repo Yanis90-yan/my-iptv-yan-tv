@@ -509,15 +509,39 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/103/index.m3u8
 #EXTINF:0 tvg-rec="7",.sci-fi
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/110/index.m3u8
+#EXTINF:0 tvg-rec="7",Киномикс
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/509/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносемья
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/125/index.m3u8
+#EXTINF:0 tvg-rec="7",Родное Кино
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/126/index.m3u8
 #EXTINF:0 tvg-rec="7",Viju TV1000 Action
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/131/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинохит
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/516/index.m3u8
 #EXTINF:0 tvg-rec="7",Amedia 2
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/510/index.m3u8
+#EXTINF:0 tvg-rec="7",Наше Новое Кино
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/517/index.m3u8
 #EXTINF:0 tvg-rec="7",ТВ 21
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/525/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинокомедия
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/145/index.m3u8
+#EXTINF:0 tvg-rec="7",Индийское Кино
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/146/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносерия
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/148/index.m3u8
 #EXTINF:0 tvg-rec="7",Русский иллюзион
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/547/index.m3u8
@@ -545,6 +569,9 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/556/index.m3u8
 #EXTINF:0 tvg-rec="7",Viju TV1000
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/132/index.m3u8
+#EXTINF:0 tvg-rec="7",Мужское Кино
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/164/index.m3u8
 #EXTINF:0 tvg-rec="7",Hollywood
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/557/index.m3u8
@@ -569,6 +596,9 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/907/index.m3u8
 #EXTINF:0 tvg-rec="7",Любимое Кино
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/722/index.m3u8
+#EXTINF:0 tvg-rec="7",Киносвидание
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/728/index.m3u8
 #EXTINF:0 tvg-rec="7",Кино ТВ
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/732/index.m3u8
@@ -2297,6 +2327,9 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/140/index.m3u8
 #EXTINF:0 tvg-rec="7",Авто Плюс
 #EXTGRP:познавательные
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/151/index.m3u8
+#EXTINF:0 tvg-rec="7",Кухня
+#EXTGRP:познавательные
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/152/index.m3u8
 #EXTINF:0 tvg-rec="7",Время
 #EXTGRP:познавательные
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/552/index.m3u8
@@ -6776,6 +6809,9 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/222/index.m3u8
 #EXTINF:0 tvg-rec="7",Nickelodeon HD
 #EXTGRP:HD
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/223/index.m3u8
+#EXTINF:0 tvg-rec="7",Кинопремьера HD
+#EXTGRP:HD
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/224/index.m3u8
 #EXTINF:0 tvg-rec="7",Матч! Игра HD
 #EXTGRP:HD
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/225/index.m3u8
@@ -7655,6 +7691,9 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/527/index.m3u8
 #EXTINF:0 tvg-rec="0",Eromania 4K
 #EXTGRP:взрослые
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/10049/index.m3u8
+#EXTINF:0 tvg-rec="3",Русская Ночь
+#EXTGRP:взрослые
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/147/index.m3u8
 #EXTINF:0 tvg-rec="3",Brazzers TV Europe Россия
 #EXTGRP:взрослые
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/910/index.m3u8
