@@ -19759,3 +19759,41 @@ http://ru2.iptvcinema.ru:88/kadr_istoriya/index.m3u8?token=WWFudHYwMXx8T1RBME1UY
 http://ru2.iptvcinema.ru:88/kadr_priroda/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
 #EXTINF:0,КАДР Мир
 http://ru2.iptvcinema.ru:88/kadr_mir/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Боевик
+http://ru2.iptvcinema.ru:88/cinex_boevik/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Комедия
+http://ru2.iptvcinema.ru:88/cinex_komediya/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Триллер
+http://ru2.iptvcinema.ru:88/cinex_triller/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Фантастика
+http://ru2.iptvcinema.ru:88/cinex_fantastika/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Ужасы
+http://ru2.iptvcinema.ru:88/cinex_uzhasy/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX История
+http://ru2.iptvcinema.ru:88/cinex_istoriya/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Фэнтези
+http://ru2.iptvcinema.ru:88/cinex_fentezi/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Детектив
+http://ru2.iptvcinema.ru:88/cinex_detektiv/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Военные
+http://ru2.iptvcinema.ru:88/cinex_voennye/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Семейные
+http://ru2.iptvcinema.ru:88/cinex_semeinye/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Приключения
+http://ru2.iptvcinema.ru:88/cinex_priklucheniya/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX СССР
+http://ru2.iptvcinema.ru:88/cinex_sssr/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Драма
+http://ru2.iptvcinema.ru:88/cinex_drama/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX New Film
+http://ru2.iptvcinema.ru:88/cinex_newfilm/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Мультфильмы 6+
+http://ru2.iptvcinema.ru:88/cinex_mult_6/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Мультфильмы 12+
+http://ru2.iptvcinema.ru:88/cinex_mult_12/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Аниме
+http://ru2.iptvcinema.ru:88/cinex_anime/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Сериалы
+http://ru2.iptvcinema.ru:88/cinex_serialy/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
+#EXTINF:0,CINEX Сериалы Россия
+http://ru2.iptvcinema.ru:88/cinex_serialy_ru/index.m3u8?token=WWFudHYwMXx8T1RBME1UYzNOVEV5TWc9PQ%3D%3D
