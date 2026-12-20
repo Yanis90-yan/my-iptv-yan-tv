@@ -359,6 +359,9 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/170/index.m3u8
 #EXTINF:0 tvg-rec="0",НТВ Следствие вели...
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/172/index.m3u8
+#EXTINF:0 tvg-rec="0",MM Holidays HD
+#EXTGRP:кино
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/174/index.m3u8
 #EXTINF:0 tvg-rec="0",VF Вестерн
 #EXTGRP:кино
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/31553/index.m3u8
@@ -2927,6 +2930,9 @@ http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/32295/index.m3u8
 #EXTINF:0 tvg-rec="0",ТНТ UHD
 #EXTGRP:развлекательные
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/19238/index.m3u8
+#EXTINF:0 tvg-rec="0",VF Новогодний камин 1 UHD
+#EXTGRP:развлекательные
+http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/175/index.m3u8
 #EXTINF:0 tvg-rec="3",Epic HD
 #EXTGRP:развлекательные
 http://qogcuqhv.vexiumis.top/iptv/P4WXL3C2TK3U9F6FAY2VRASV/2054/index.m3u8
@@ -15068,24 +15074,6 @@ http://cdn.balelbrus.com/bigteisti6/eurosport_1/index.m3u8?token=WWFuODg4fHxXVGt
 #EXTINF:0  tvg-id="elb1461"  catchup="flussonic" catchup-days="3" tvg-name="Eurosport 2 HD" group-title="Спортивные" tvg-logo="https://p.rapidnas.org/img/logos/sport/eurosport2.png",Eurosport 2 HD
 #EXTGRP:Спортивные
 http://cdn.balelbrus.com/bigteisti6/eurosport_2/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb2240"  catchup="flussonic" catchup-days="3" tvg-name="Musicbox 80s" group-title="Музыкальные" tvg-logo="https://p.rapidnas.org/img/logos/music/musicbox80s.png",Musicbox 80s
-#EXTGRP:Музыкальные
-http://cdn.balelbrus.com/bigteisti3/aa_2_5027/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb2240"  catchup="flussonic" catchup-days="3" tvg-name="Musicbox 90s" group-title="Музыкальные" tvg-logo="https://p.rapidnas.org/img/logos/music/musicbox90s.png",Musicbox 90s
-#EXTGRP:Музыкальные
-http://cdn.balelbrus.com/bigteisti6/aa_2_5028/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb2240"  catchup="flussonic" catchup-days="3" tvg-name="Musicbox 00s" group-title="Музыкальные" tvg-logo="https://p.rapidnas.org/img/logos/music/musicbox00s.png",Musicbox 00s
-#EXTGRP:Музыкальные
-http://cdn.balelbrus.com/bigteisti6/aa_2_5029/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4913"  catchup="flussonic" catchup-days="3" tvg-name="Musicbox Classic" group-title="Музыкальные" tvg-logo="https://p.rapidnas.org/img/logos/music/musicbox-classic.png",Musicbox Classic
-#EXTGRP:Музыкальные
-http://cdn.balelbrus.com/bigteisti6/aa_2_5030/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4914"  catchup="flussonic" catchup-days="3" tvg-name="Musicbox Dance" group-title="Музыкальные" tvg-logo="https://p.rapidnas.org/img/logos/music/musicbox-dance.png",Musicbox Dance
-#EXTGRP:Музыкальные
-http://cdn.balelbrus.com/bigteisti6/aa_2_5031/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4915"  catchup="flussonic" catchup-days="3" tvg-name="Musicbox Hits" group-title="Музыкальные" tvg-logo="https://p.rapidnas.org/img/logos/music/musicbox-hits.png",Musicbox Hits
-#EXTGRP:Музыкальные
-http://cdn.balelbrus.com/bigteisti6/aa_2_5032/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb2240"  catchup="flussonic" catchup-days="3" tvg-name="V2BEAT" group-title="Музыкальные" tvg-logo="https://p.rapidnas.org/img/logos/music/v2beat.png",V2BEAT
 #EXTGRP:Музыкальные
 http://cdn.balelbrus.com/bigteisti6/aa_2_5034/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
