@@ -12479,6 +12479,9 @@ http://cdn.balelbrus.com/bigteisti3/yu_plus_7/index.m3u8?token=WWFuODg4fHxXVGt3T
 #EXTINF:0  tvg-id="elb730"  catchup="flussonic" catchup-days="3" tvg-name="Пятый канал +2" group-title="Плюсовые (RU)" tvg-logo="https://p.rapidnas.org/img/logos/efir/5kanal-ru-pl2.png",Пятый канал +2
 #EXTGRP:Плюсовые (RU)
 http://cdn.balelbrus.com/bigteisti2/FIVEPLUS2/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb731"  catchup="flussonic" catchup-days="3" tvg-name="Пятый канал +4" group-title="Плюсовые (RU)" tvg-logo="https://p.rapidnas.org/img/logos/region/5kanal-ru-pl4.png",Пятый канал +4
+#EXTGRP:Плюсовые (RU)
+http://cdn.balelbrus.com/bigteisti6/MIXM_TV_HD/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb732"  catchup="flussonic" catchup-days="3" tvg-name="Пятый канал +7" group-title="Плюсовые (RU)" tvg-logo="https://p.rapidnas.org/img/logos/show/5kanal-ru-pl7.png",Пятый канал +7
 #EXTGRP:Плюсовые (RU)
 http://cdn.balelbrus.com/bigteisti2/08936904/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
@@ -12644,24 +12647,6 @@ http://cdn.balelbrus.com/bigteisti6/muztv_plus7/index.m3u8?token=WWFuODg4fHxXVGt
 #EXTINF:0  tvg-id="elb2401"  catchup="flussonic" catchup-days="3" tvg-name="Пятница! +2" group-title="Плюсовые (RU)" tvg-logo="https://p.rapidnas.org/img/logos/region/piatnica-pl2.png",Пятница! +2
 #EXTGRP:Плюсовые (RU)
 http://cdn.balelbrus.com/bigteisti8/aa_2_5036/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4986"  catchup="flussonic" catchup-days="3" tvg-name="Кинокнига" group-title="Новые каналы" tvg-logo="https://p.rapidnas.org/img/logos/films/kinokniga.png",Кинокнига
-#EXTGRP:Новые каналы
-http://cdn.balelbrus.com/bigteisti1/aa_4_5014/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4987"  catchup="flussonic" catchup-days="3" tvg-name="KinoJam3 HD" group-title="Новые каналы" tvg-logo="https://p.rapidnas.org/img/logos/films/kinojam3.png",KinoJam3 HD
-#EXTGRP:Новые каналы
-http://cdn.balelbrus.com/bigteisti2/aa_4_5015/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4988"  catchup="flussonic" catchup-days="3" tvg-name="VHS-ка Детский HD" group-title="Новые каналы" tvg-logo="https://p.rapidnas.org/img/logos/detskie/vhska-detsky.png",VHS-ка Детский HD
-#EXTGRP:Новые каналы
-http://cdn.balelbrus.com/bigteisti3/aa_4_5016/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4989"  catchup="flussonic" catchup-days="3" tvg-name="TopoToon" group-title="Новые каналы" tvg-logo="https://p.rapidnas.org/img/logos/detskie/topotoon.png",TopoToon
-#EXTGRP:Новые каналы
-http://cdn.balelbrus.com/bigteisti6/aa_4_5017/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4990"  catchup="flussonic" catchup-days="3" tvg-name="НТВ Следствие вели" group-title="Новые каналы" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/ntv-sledstvie-veli.png",НТВ Следствие вели
-#EXTGRP:Новые каналы
-http://cdn.balelbrus.com/bigteisti8/aa_4_5018/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
-#EXTINF:0  tvg-id="elb4991"  catchup="flussonic" catchup-days="3" tvg-name="НТВ Своя игра" group-title="Новые каналы" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/ntv-svoja-igra.png",НТВ Своя игра
-#EXTGRP:Новые каналы
-http://cdn.balelbrus.com/bigteisti9/aa_4_5019/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb416"  catchup="flussonic" catchup-days="3" tvg-name="ТНВ Планета" group-title="Региональные" tvg-logo="https://p.rapidnas.org/img/logos/region/tnv.png",ТНВ Планета
 #EXTGRP:Региональные
 http://cdn.balelbrus.com/bigteisti6/NASA/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
@@ -12833,6 +12818,9 @@ http://cdn.balelbrus.com/bigteisti2/KINOJAM1/index.m3u8?token=WWFuODg4fHxXVGt3Tk
 #EXTINF:0  tvg-id="elb1742"  catchup="flussonic" catchup-days="3" tvg-name="Киноджем 2 HD" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/kinojam2.png",Киноджем 2 HD
 #EXTGRP:Фильмы и сериалы
 http://cdn.balelbrus.com/bigteisti9/KINOJAM2/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb4987"  catchup="flussonic" catchup-days="3" tvg-name="Киноджем 3 HD" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/kinojam3.png",Киноджем 3 HD
+#EXTGRP:Фильмы и сериалы
+http://cdn.balelbrus.com/bigteisti2/aa_4_5015/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb31"  catchup="flussonic" catchup-days="3" tvg-name="Болт HD" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/bolt.png",Болт HD
 #EXTGRP:Фильмы и сериалы
 http://cdn.balelbrus.com/bigteisti10/BOLT/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
@@ -13040,6 +13028,9 @@ http://cdn.balelbrus.com/bigteisti6/illyuzionplus_HD/index.m3u8?token=WWFuODg4fH
 #EXTINF:0  tvg-id="elb1775"  catchup="flussonic" catchup-days="3" tvg-name="Классика Кино" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/klassika-kino.png",Классика Кино
 #EXTGRP:Фильмы и сериалы
 http://cdn.balelbrus.com/bigteisti2/movieclassic/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb4986"  catchup="flussonic" catchup-days="3" tvg-name="Кинокнига" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/kinokniga.png",Кинокнига
+#EXTGRP:Фильмы и сериалы
+http://cdn.balelbrus.com/bigteisti1/aa_4_5014/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb245"  catchup="flussonic" catchup-days="3" tvg-name="Кинохит" group-title="Фильмы и сериалы" tvg-logo="https://p.rapidnas.org/img/logos/films/kinoxit.png",Кинохит
 #EXTGRP:Фильмы и сериалы
 http://cdn.balelbrus.com/bigteisti2/kinohit/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
@@ -13586,6 +13577,9 @@ http://cdn.balelbrus.com/bigteisti1/08936921/index.m3u8?token=WWFuODg4fHxXVGt3Tk
 #EXTINF:0  tvg-id="elb4268"  catchup="flussonic" catchup-days="3" tvg-name="Karlson TV Студия Альтернативного Перевода" group-title="KinoINT" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/karloson_tv.jpg",Karlson TV Студия Альтернативного Перевода
 #EXTGRP:KinoINT
 http://cdn.balelbrus.com/bigteisti1/08936922/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb4992"   tvg-name="MM Holidays HD" group-title="KinoINT" tvg-logo="https://p.rapidnas.org/img/logos/minimax/mm_holidays.png",MM Holidays HD
+#EXTGRP:KinoINT
+http://cdn.balelbrus.com/bigteisti19/08946978/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb483"  catchup="flussonic" catchup-days="3" tvg-name="MM 007 HD" group-title="KinoINT" tvg-logo="https://p.rapidnas.org/img/logos/minimax/1001.png",MM 007 HD
 #EXTGRP:KinoINT
 http://cdn.balelbrus.com/bigteisti13/minimax_007/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
@@ -13862,6 +13856,12 @@ http://cdn.balelbrus.com/bigteisti3/aa_1_5003/index.m3u8?token=WWFuODg4fHxXVGt3T
 #EXTINF:0  tvg-id="elb4892"  catchup="flussonic" catchup-days="3" tvg-name="GL Civilizations" group-title="KinoINT" tvg-logo="https://p.rapidnas.org/img/logos/GL/goldline-civils.png",GL Civilizations
 #EXTGRP:KinoINT
 http://cdn.balelbrus.com/bigteisti3/aa_1_5002/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb4988"  catchup="flussonic" catchup-days="3" tvg-name="VHS-ка Детский HD" group-title="Детские" tvg-logo="https://p.rapidnas.org/img/logos/detskie/vhska-detsky.png",VHS-ка Детский HD
+#EXTGRP:Детские
+http://cdn.balelbrus.com/bigteisti3/aa_4_5016/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb4989"  catchup="flussonic" catchup-days="3" tvg-name="TopoToon" group-title="Детские" tvg-logo="https://p.rapidnas.org/img/logos/detskie/topotoon.png",TopoToon
+#EXTGRP:Детские
+http://cdn.balelbrus.com/bigteisti6/aa_4_5017/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb4904"  catchup="flussonic" catchup-days="3" tvg-name="Умка" group-title="Детские" tvg-logo="https://p.rapidnas.org/img/logos/detskie/umka.png",Умка
 #EXTGRP:Детские
 http://cdn.balelbrus.com/bigteisti1/aa_2_5005/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
@@ -13991,6 +13991,12 @@ http://cdn.balelbrus.com/bigteisti3/08936907/index.m3u8?token=WWFuODg4fHxXVGt3Tk
 #EXTINF:0  tvg-id="elb1160"  catchup="flussonic" catchup-days="3" tvg-name="Чижик HD" group-title="Детские" tvg-logo="https://p.rapidnas.org/img/logos/detskie/chizhik.png",Чижик HD
 #EXTGRP:Детские
 http://cdn.balelbrus.com/bigteisti9/08936909/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb4990"  catchup="flussonic" catchup-days="3" tvg-name="НТВ Следствие вели" group-title="Познавательные" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/ntv-sledstvie-veli.png",НТВ Следствие вели
+#EXTGRP:Познавательные
+http://cdn.balelbrus.com/bigteisti8/aa_4_5018/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
+#EXTINF:0  tvg-id="elb4991"  catchup="flussonic" catchup-days="3" tvg-name="НТВ Своя игра" group-title="Познавательные" tvg-logo="https://p.rapidnas.org/img/logos/kinoInt/ntv-svoja-igra.png",НТВ Своя игра
+#EXTGRP:Познавательные
+http://cdn.balelbrus.com/bigteisti9/aa_4_5019/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
 #EXTINF:0  tvg-id="elb161"  catchup="flussonic" catchup-days="3" tvg-name="Женский Журнал HD" group-title="Познавательные" tvg-logo="https://p.rapidnas.org/img/logos/show/ZHENZHURNAL200.png",Женский Журнал HD
 #EXTGRP:Познавательные
 http://cdn.balelbrus.com/bigteisti1/aa_4_968/index.m3u8?token=WWFuODg4fHxXVGt3TkRFM056VXhNako1
